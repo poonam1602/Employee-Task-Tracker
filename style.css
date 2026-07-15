@@ -1,0 +1,383 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eaf4ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-container{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+h3{
+    text-align:center;
+    margin-bottom:25px;
+    color:#555;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border:2px solid #2563eb;
+}
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+.dashboard{
+
+    width:90%;
+    margin:auto;
+    padding:40px;
+
+}
+
+.dashboard h1{
+
+    color:#2563eb;
+    text-align:center;
+
+}
+
+.dashboard h2{
+
+    margin-top:20px;
+
+}
+
+.cards{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+    gap:20px;
+
+}
+
+.card{
+
+    background:white;
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0px 5px 15px rgba(0,0,0,.2);
+
+}
+
+.card h3{
+
+    color:#555;
+
+}
+
+.card p{
+
+    font-size:35px;
+    color:#2563eb;
+    margin-top:20px;
+
+}
+
+.buttons{
+
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+}
+
+.buttons button{
+
+    width:180px;
+
+}
+.task-container{
+
+    width:600px;
+    background:white;
+    margin:40px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 8px 20px rgba(0,0,0,.2);
+
+}
+
+.task-container h1{
+
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:25px;
+
+}
+
+.task-container label{
+
+    font-weight:bold;
+    display:block;
+    margin-top:15px;
+
+}
+
+.task-container input,
+.task-container select,
+.task-container textarea{
+
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+
+}
+
+.task-container button{
+
+    margin-top:25px;
+    width:100%;
+
+}
+.table-container{
+
+    width:95%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+
+}
+
+th{
+
+    background:#2563eb;
+    color:white;
+    padding:15px;
+
+}
+
+td{
+
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+    background:#f3f8ff;
+
+}
+
+#search{
+
+    width:350px;
+    padding:12px;
+    margin-top:20px;
+    border-radius:8px;
+    border:1px solid gray;
+
+}
+.container{
+
+    display:flex;
+
+}
+
+.sidebar{
+
+    width:250px;
+
+    height:100vh;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:30px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:15px;
+
+    margin:15px 0;
+
+    cursor:pointer;
+
+    border-radius:10px;
+
+}
+
+.sidebar li:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+}
+
+.main{
+
+    flex:1;
+
+    padding:40px;
+
+}
+.priority,
+.status{
+
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:bold;
+
+}
+
+/* Priority */
+
+.high{
+
+    background:#dc2626;
+
+}
+
+.medium{
+
+    background:#f59e0b;
+
+}
+
+.low{
+
+    background:#16a34a;
+
+}
+
+/* Status */
+
+.completed{
+
+    background:#16a34a;
+
+}
+
+.pending{
+
+    background:#ef4444;
+
+}
+
+.in-progress{
+
+    background:#2563eb;
+
+}
+.progress-container{
+
+    width:100%;
+
+    background:#ddd;
+
+    border-radius:25px;
+
+    margin-top:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-bar{
+
+    width:0%;
+
+    height:30px;
+
+    background:#16a34a;
+
+    transition:1s;
+
+}
+
+#progressText{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
